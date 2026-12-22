@@ -1,0 +1,12 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "a5f39d40-e63d-4aad-9a91-e3eaad30eb63",
+  "author": "一块掉色的木头",
+  "description": {
+    "": "网格转参数化：原始 STL 按明确单位导入，保留原生圆弧和实体特征"
+  },
+  "version": "0.6.3",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac"
+}
