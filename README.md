@@ -25,5 +25,13 @@
 ## English summary
 This unofficial Autodesk Fusion add-in reconstructs supported STL meshes into editable sketches and extrusion features. Direct STL mode interprets coordinates as millimetres by default; STL itself carries no units. Review preview dimensions before creating features. Unsupported or ambiguous curvature may be rejected. Autodesk software is not bundled.
 
+## 作者与联系方式 / Author & Contact
+
+**一块掉色的木头** · 木工 CNC｜CAD/CAM｜AI 自动化｜开源工具开发。
+
+- 抖音（Douyin）：搜索「一块掉色的木头｜LifeOS开发日志」，或打开[数控加工相关作品](https://www.douyin.com/video/7710869264210973864)，点击作者头像进入主页。
+- GitHub：[g294322090-art](https://github.com/g294322090-art)
+- 插件使用问题、功能建议和缺陷反馈：[GitHub Issues](https://github.com/g294322090-art/fusion-mesh-to-parametric/issues)。
+
 ## 许可
 仓库公开计划：GitHub 主仓库，Gitee 镜像，仓库名 `fusion-mesh-to-parametric`。维护者署名「一块掉色的木头」。本包是离线发布候选，尚未公开。插件目录与经测试的 0.6.3 仅有 manifest 作者显示名一处差异，不改变加载标识或执行逻辑。确认持权范围和发布授权后再公开。见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
