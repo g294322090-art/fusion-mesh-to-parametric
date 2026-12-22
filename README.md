@@ -1,10 +1,10 @@
 # 网格转参数化 · Fusion Mesh to Parametric
-社区版 v0.6.3 发布候选 · 维护者：**一块掉色的木头**
+社区版 v0.6.3 · 维护者：**一块掉色的木头**
 
 为 Autodesk Fusion 把部分结构清楚的 STL 网格重建为可编辑的草图和拉伸特征。能可靠识别时保留原生圆、圆弧和椭圆弧；不是把三角面包进 STEP，也不是任意扫描转实体。需要 Autodesk Fusion，不包含 Autodesk 的软件或 SDK。
 
 ## 安装（Mac / Windows）
-1. 解压本仓库或版本压缩包。保留 `网格转参数化` 文件夹原名；文件夹、主 Python 文件和 manifest 要同名。
+1. 打开 [v0.6.3 社区版发布页](https://github.com/g294322090-art/fusion-mesh-to-parametric/releases/tag/v0.6.3)，在 Assets（资源）中下载社区版 ZIP 安装包（不是 GitHub 自动生成的 Source code 压缩包），然后解压。保留 `网格转参数化` 文件夹原名；文件夹、主 Python 文件和 manifest 要同名。
 2. 在 Fusion 的「设计 → 实用程序 → 附加模块 → 脚本和附加模块」，切到「附加模块」，点「+」选择整个 `网格转参数化` 文件夹，选中并点「运行」。或先把整个文件夹复制到对应系统的 AddIns 目录，再从同一窗口运行：
    - Mac：`~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns/`
    - Windows：`%APPDATA%\Autodesk\Autodesk Fusion 360\API\AddIns\`
@@ -34,4 +34,4 @@ This unofficial Autodesk Fusion add-in reconstructs supported STL meshes into ed
 - 插件使用问题、功能建议和缺陷反馈：[GitHub Issues](https://github.com/g294322090-art/fusion-mesh-to-parametric/issues)。
 
 ## 许可
-仓库公开计划：GitHub 主仓库，Gitee 镜像，仓库名 `fusion-mesh-to-parametric`。维护者署名「一块掉色的木头」。本包是离线发布候选，尚未公开。插件目录与经测试的 0.6.3 仅有 manifest 作者显示名一处差异，不改变加载标识或执行逻辑。确认持权范围和发布授权后再公开。见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
+GitHub 主仓库已公开发布 [v0.6.3 社区版](https://github.com/g294322090-art/fusion-mesh-to-parametric/releases/tag/v0.6.3)，Gitee 镜像尚未发布。仓库名 `fusion-mesh-to-parametric`，维护者署名「一块掉色的木头」。插件目录与经测试的 0.6.3 仅有 manifest 作者显示名一处差异，不改变加载标识或执行逻辑。见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
